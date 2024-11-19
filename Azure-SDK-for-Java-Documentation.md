@@ -51,5 +51,5 @@ Fork the repository and create a feature branch for your changes.
 Submit a pull request with a clear description of the changes you made.
 Follow the guidelines provided in the CONTRIBUTING.md file.
 Additional Links
-Azure SDK for Java Documentation
-Azure SDK Design Guidelines**
+[Azure SDK for Java Documentation](https://learn.microsoft.com/en-us/azure/developer/java/)
+[Azure SDK Design Guidelines](https://learn.microsoft.com/en-us/docs/)
