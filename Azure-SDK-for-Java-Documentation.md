@@ -25,25 +25,25 @@ Integrate the SDK into your Java project or run example scripts provided in the 
 **General Project Information**
 
  Characteristic	         Value
-* Name of the Repository	azure-sdk-for-java
-* Commit Number	                31,834
-* Last Commit	               Nov 18, 2024
-* License	          MIT
-* Branches	          Main, Dev, Release-Notes, Feature-XYZ
-* Default Branch	 main
-* Contributor Numbers	 99
-* Releases               33
-* Watchers	         426
-* Stars	                 2.4K
-* Number of Forks	 2K
-* Size of the Project	 1.5 GB
-* Homepage	         Azure SDK for Java Homepage
-* Total Issues	        10,998
-* Open Issues	        788
-* Total Pull Requests	31,834
-* Open Pull Requests	126
-* Archived	        No
-* Programming Languages	Java, PowerShell, Shell, Batchfile
+* Name of the Repository: 	azure-sdk-for-java
+* Commit Number:	                31,834
+* Last Commit:	               Nov 18, 2024
+* License	:          MIT
+* Branches	 :         Main, Dev, Release-Notes, Feature-XYZ
+* Default Branch:	 main
+* Contributor Numbers:	 99
+* Releases            :   33
+* Watchers	       :  426
+* Stars	            :     2.4K
+* Number of Forks:	 2K
+* Size of the Project	: 1.5 GB
+* Homepage	:         Azure SDK for Java Homepage
+* Total Issues	:        10,998
+* Open Issues	:        788
+* Total Pull Requests	:31,834
+* Open Pull Requests:	126
+* Archived	:        No
+* Programming Languages	:Java, PowerShell, Shell, Batchfile
 
 ***
 
