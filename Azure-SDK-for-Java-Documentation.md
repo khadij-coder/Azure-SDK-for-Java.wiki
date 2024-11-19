@@ -23,10 +23,11 @@ Start using the SDK:
 Integrate the SDK into your Java project or run example scripts provided in the repository.
 
 **General Project Information**
+
  Characteristic	         Value
 * Name of the Repository	azure-sdk-for-java
-* Commit Number	           31,834
-* Last Commit	          Nov 18, 2024
+* Commit Number	                31,834
+* Last Commit	               Nov 18, 2024
 * License	          MIT
 * Branches	          Main, Dev, Release-Notes, Feature-XYZ
 * Default Branch	 main
@@ -51,6 +52,7 @@ Fork the repository and create a feature branch for your changes.
 Submit a pull request with a clear description of the changes you made.
 Follow the guidelines provided in the CONTRIBUTING.md file.
 Additional Links
+
 [Azure SDK for Java Documentation](https://learn.microsoft.com/en-us/azure/developer/java/)
 
 
