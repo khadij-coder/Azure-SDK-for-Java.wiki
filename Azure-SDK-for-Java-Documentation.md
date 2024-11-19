@@ -1,4 +1,4 @@
-**Project Description**
+> **Project Description**
 ***
 
 The Azure SDK for Java provides Java developers with APIs to interact with Microsoft Azure services such as storage, compute, and networking. This SDK enables developers to build secure and scalable applications on Azure using the Java programming language.
